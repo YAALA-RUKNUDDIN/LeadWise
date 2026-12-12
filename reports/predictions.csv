@@ -1,0 +1,301 @@
+enquiry_id,course,source,location,age_minutes,response_time_minutes,follow_ups,joined,lead_score,priority,suggested_action,reasons,probability,predicted,correct,dummy_class,model_rank,oldest_rank
+LW-0004,UPSC,Instagram,Hyderabad,343,144,0,0,8,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | First reply in 144 min (Lower),0.0786529681584159,0,True,0,284,224
+LW-0009,JEE,Referral,Hyderabad,0,,0,1,64,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.6357229149505166,1,True,0,88,264
+LW-0017,NEET,Walk-in,Hyderabad,1094,0,1,1,85,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 1 follow-up (Higher),0.8527471679617397,1,True,0,26,163
+LW-0022,JEE,Referral,Hyderabad,2189,1434,0,0,39,Low,Follow up in 3 days,"Referral source (Higher) | First reply in 1,434 min (Lower) | 0 follow-ups (Lower)",0.38565739627836965,0,True,0,140,65
+LW-0026,JEE,Instagram,Bengaluru,30,,0,0,11,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.11027576884067158,0,True,0,262,261
+LW-0028,JEE,Instagram,Chennai,1804,13,3,1,30,Low,Follow up in 3 days,Instagram source (Lower) | 3 follow-ups (Higher) | First reply in 13 min (Higher),0.3013901098772689,0,False,0,161,102
+LW-0029,JEE,Instagram,Pune,1557,66,2,1,30,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | JEE course (Higher),0.3035306154622733,0,False,0,160,123
+LW-0034,NEET,Instagram,Pune,451,74,1,0,19,Low,Follow up in 3 days,Instagram source (Lower) | 451 min since enquiry (Higher) | 1 follow-up (Higher),0.19420315348949607,0,True,0,211,210
+LW-0044,JEE,Website,Bengaluru,2573,728,0,0,12,Low,Follow up in 3 days,"First reply in 728 min (Lower) | 0 follow-ups (Lower) | 2,573 min since enquiry (Lower)",0.11595875187636319,0,True,0,254,26
+LW-0054,NEET,Website,Pune,437,284,0,0,20,Low,Follow up in 3 days,First reply in 284 min (Lower) | 0 follow-ups (Lower) | 437 min since enquiry (Higher),0.19706656759995744,0,True,0,207,213
+LW-0060,JEE,Referral,Bengaluru,501,,0,1,60,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.5988644141089315,1,True,0,94,209
+LW-0062,NEET,Walk-in,Chennai,0,,0,0,44,Medium,Send fee details,Walk-in source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.4359310712023124,0,True,0,132,265
+LW-0063,NEET,Instagram,Hyderabad,140,15,0,0,19,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | 140 min since enquiry (Higher),0.1864486964675612,0,True,0,216,250
+LW-0066,NEET,Website,Bengaluru,359,11,2,1,67,Medium,Send fee details,2 follow-ups (Higher) | First reply in 11 min (Higher) | 359 min since enquiry (Higher),0.6732697586920975,1,True,0,78,220
+LW-0070,NEET,Instagram,Hyderabad,2863,15,2,0,24,Low,Follow up in 3 days,"Instagram source (Lower) | 2 follow-ups (Higher) | 2,863 min since enquiry (Lower)",0.24341733226098672,0,True,0,184,1
+LW-0077,JEE,Website,Chennai,2131,692,0,0,13,Low,Follow up in 3 days,First reply in 692 min (Lower) | 0 follow-ups (Lower) | JEE course (Higher),0.1325152022393314,0,True,0,245,71
+LW-0080,UPSC,Referral,Pune,1227,40,1,1,70,High,Call today,Referral source (Higher) | UPSC course (Lower) | 1 follow-up (Higher),0.7022858354266319,1,True,0,70,151
+LW-0095,JEE,Website,Hyderabad,1650,179,2,1,46,Medium,Send fee details,2 follow-ups (Higher) | First reply in 179 min (Lower) | JEE course (Higher),0.46217434896431847,1,True,0,126,113
+LW-0096,NEET,Walk-in,Hyderabad,277,0,1,0,88,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 277 min since enquiry (Higher),0.8819357602272413,1,False,0,16,232
+LW-0112,JEE,Instagram,Bengaluru,111,9,0,0,27,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 9 min (Higher) | 0 follow-ups (Lower),0.2654585468564823,0,True,0,173,253
+LW-0119,NEET,Referral,Hyderabad,314,41,0,1,70,High,Call today,Referral source (Higher) | 0 follow-ups (Lower) | 314 min since enquiry (Higher),0.6961343793461361,1,True,0,74,227
+LW-0122,NEET,Referral,Bengaluru,0,,0,1,56,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.5612641948467274,1,True,0,103,266
+LW-0123,JEE,Walk-in,Bengaluru,2534,0,2,1,90,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9013232192651138,1,True,0,10,30
+LW-0124,NEET,Walk-in,Hyderabad,1162,0,1,1,85,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 1 follow-up (Higher),0.8500665554168544,1,True,0,28,156
+LW-0153,JEE,Website,Pune,2032,458,1,0,24,Low,Follow up in 3 days,"First reply in 458 min (Lower) | JEE course (Higher) | 2,032 min since enquiry (Lower)",0.24322170588154937,0,True,0,185,81
+LW-0160,UPSC,Referral,Hyderabad,2466,479,1,0,44,Medium,Send fee details,"Referral source (Higher) | First reply in 479 min (Lower) | 2,466 min since enquiry (Lower)",0.4405083061156428,1,False,0,131,38
+LW-0171,JEE,Instagram,Bengaluru,1979,63,3,0,21,Low,Follow up in 3 days,Instagram source (Lower) | 3 follow-ups (Higher) | JEE course (Higher),0.20840129565052373,0,True,0,197,88
+LW-0184,JEE,Referral,Pune,336,15,0,1,80,High,Call today,Referral source (Higher) | 0 follow-ups (Lower) | First reply in 15 min (Higher),0.8040267322864754,1,True,0,47,225
+LW-0185,UPSC,Instagram,Bengaluru,0,,0,0,6,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.06439168744754124,0,True,0,291,267
+LW-0189,UPSC,Walk-in,Hyderabad,508,0,2,1,90,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9042777250790932,1,True,0,9,208
+LW-0197,NEET,Referral,Hyderabad,66,32,0,1,73,High,Call today,Referral source (Higher) | 0 follow-ups (Lower) | 66 min since enquiry (Higher),0.726304400274191,1,True,0,68,257
+LW-0202,CAT,Website,Bengaluru,1593,2,0,1,30,Low,Follow up in 3 days,First reply in 2 min (Higher) | 0 follow-ups (Lower) | CAT course (Lower),0.3038356966707361,0,False,0,159,119
+LW-0203,NEET,Website,Hyderabad,0,,0,0,20,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.1985305034780924,0,True,0,202,268
+LW-0204,JEE,Walk-in,Chennai,570,0,2,0,94,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.943959006315568,1,False,0,2,203
+LW-0205,JEE,Walk-in,Chennai,1577,0,0,1,79,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.7895986430194407,1,True,0,50,121
+LW-0214,UPSC,Instagram,Hyderabad,2822,16,0,0,7,Low,Follow up in 3 days,"Instagram source (Lower) | 2,822 min since enquiry (Lower) | 0 follow-ups (Lower)",0.06826996285507708,0,True,0,290,5
+LW-0234,NEET,Website,Bengaluru,1114,165,0,0,19,Low,Follow up in 3 days,0 follow-ups (Lower) | First reply in 165 min (Lower) | Website source (Lower),0.18855469180486525,0,True,0,214,161
+LW-0240,JEE,Instagram,Chennai,2,,0,0,11,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.11113472170598519,0,True,0,260,263
+LW-0255,JEE,Website,Bengaluru,2794,99,1,0,28,Low,Follow up in 3 days,"2,794 min since enquiry (Lower) | JEE course (Higher) | First reply in 99 min (Lower)",0.2825204928606621,0,True,0,165,9
+LW-0258,JEE,Website,Pune,1541,,0,0,17,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | JEE course (Higher),0.17291202537456943,0,True,0,221,125
+LW-0262,UPSC,Website,Bengaluru,828,53,0,0,21,Low,Follow up in 3 days,0 follow-ups (Lower) | UPSC course (Lower) | Website source (Lower),0.20870696797690516,0,True,0,196,185
+LW-0264,JEE,Referral,Bengaluru,0,,0,1,64,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.6357229149505166,1,True,0,89,269
+LW-0275,UPSC,Website,Hyderabad,1883,32,3,0,33,Low,Follow up in 3 days,"3 follow-ups (Higher) | UPSC course (Lower) | 1,883 min since enquiry (Lower)",0.3280118282531363,0,True,0,156,95
+LW-0294,JEE,Walk-in,Pune,2228,0,1,1,85,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | JEE course (Higher),0.847290969841656,1,True,0,29,57
+LW-0297,CAT,Instagram,Pune,2113,36,3,0,13,Low,Follow up in 3 days,Instagram source (Lower) | CAT course (Lower) | 3 follow-ups (Higher),0.12907775437878463,0,True,0,246,75
+LW-0301,UPSC,Website,Pune,2208,14,2,1,45,Medium,Send fee details,"2 follow-ups (Higher) | First reply in 14 min (Higher) | 2,208 min since enquiry (Lower)",0.44899592093009144,1,True,0,129,63
+LW-0305,UPSC,Instagram,Hyderabad,575,38,0,1,10,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | UPSC course (Lower),0.10400896174892155,0,False,0,266,202
+LW-0307,NEET,Instagram,Pune,0,,0,0,8,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.08400512241139226,0,True,0,278,270
+LW-0308,NEET,Instagram,Hyderabad,816,427,2,0,19,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | First reply in 427 min (Lower),0.19057129125511074,0,True,0,213,187
+LW-0311,NEET,Website,Pune,605,,0,0,17,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 605 min since enquiry (Higher),0.17022648648963726,0,True,0,222,200
+LW-0318,UPSC,Website,Bengaluru,12,11,0,0,34,Low,Follow up in 3 days,0 follow-ups (Lower) | First reply in 11 min (Higher) | 12 min since enquiry (Higher),0.34442159931017274,0,True,0,152,262
+LW-0329,NEET,Instagram,Bengaluru,804,77,1,0,18,Low,Follow up in 3 days,Instagram source (Lower) | 1 follow-up (Higher) | 804 min since enquiry (Higher),0.17591676342700804,0,True,0,220,188
+LW-0335,JEE,Instagram,Bengaluru,2118,19,3,0,26,Low,Follow up in 3 days,Instagram source (Lower) | 3 follow-ups (Higher) | JEE course (Higher),0.2608332434989479,0,True,0,176,74
+LW-0337,JEE,Website,Hyderabad,2793,37,2,1,49,Medium,Send fee details,"2 follow-ups (Higher) | 2,793 min since enquiry (Lower) | JEE course (Higher)",0.48547784567713104,1,True,0,120,10
+LW-0338,UPSC,Walk-in,Hyderabad,996,0,1,1,82,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | UPSC course (Lower),0.8175401101927824,1,True,0,37,173
+LW-0349,NEET,Referral,Pune,2257,19,3,1,78,High,Call today,"Referral source (Higher) | 3 follow-ups (Higher) | 2,257 min since enquiry (Lower)",0.7755498745530239,1,True,0,54,55
+LW-0357,UPSC,Instagram,Bengaluru,2800,46,4,0,8,Low,Follow up in 3 days,"Instagram source (Lower) | 2,800 min since enquiry (Lower) | UPSC course (Lower)",0.07694566661233825,0,True,0,286,8
+LW-0366,NEET,Instagram,Hyderabad,0,,0,0,8,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.08400512241139226,0,True,0,279,271
+LW-0367,UPSC,Walk-in,Pune,1778,0,1,1,78,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | UPSC course (Lower),0.7783535573043954,1,True,0,52,105
+LW-0372,JEE,Walk-in,Hyderabad,2097,0,2,1,91,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9127897774256893,1,True,0,7,76
+LW-0375,JEE,Walk-in,Pune,375,0,0,1,85,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.8451494015460926,1,True,0,30,219
+LW-0380,UPSC,Instagram,Hyderabad,1760,340,0,0,4,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 340 min (Lower) | 0 follow-ups (Lower),0.041109073738819085,0,True,0,298,106
+LW-0382,CAT,Walk-in,Hyderabad,2419,0,2,1,83,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.8258708473956868,1,True,0,35,41
+LW-0398,JEE,Walk-in,Bengaluru,1325,0,2,1,93,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9301333980206568,1,True,0,3,142
+LW-0402,CAT,Website,Chennai,1458,5,0,0,27,Low,Follow up in 3 days,First reply in 5 min (Higher) | 0 follow-ups (Lower) | CAT course (Lower),0.27142260904813026,0,True,0,169,131
+LW-0410,CAT,Website,Hyderabad,424,18,0,0,27,Low,Follow up in 3 days,0 follow-ups (Lower) | CAT course (Lower) | First reply in 18 min (Higher),0.2692456466259202,0,True,0,170,214
+LW-0411,NEET,Instagram,Hyderabad,2430,125,2,0,17,Low,Follow up in 3 days,"Instagram source (Lower) | 2 follow-ups (Higher) | 2,430 min since enquiry (Lower)",0.16858186053416804,0,True,0,223,40
+LW-0412,NEET,Website,Hyderabad,1951,21,0,1,24,Low,Follow up in 3 days,"0 follow-ups (Lower) | First reply in 21 min (Higher) | 1,951 min since enquiry (Lower)",0.24305607958175146,0,False,0,186,91
+LW-0417,JEE,Walk-in,Pune,2663,0,3,1,86,High,Call today,"First reply in 0 min (Higher) | Walk-in source (Higher) | 2,663 min since enquiry (Lower)",0.8564389328090739,1,True,0,23,20
+LW-0422,JEE,Walk-in,Hyderabad,94,0,0,1,86,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.8562654974434387,1,True,0,24,255
+LW-0423,JEE,Website,Chennai,1411,311,4,0,27,Low,Follow up in 3 days,First reply in 311 min (Lower) | JEE course (Higher) | Website source (Lower),0.2674253666040099,0,True,0,171,137
+LW-0424,JEE,Referral,Hyderabad,2160,516,3,1,65,Medium,Send fee details,Referral source (Higher) | First reply in 516 min (Lower) | 3 follow-ups (Higher),0.6548610133587155,1,True,0,83,69
+LW-0425,NEET,Website,Pune,994,11,1,1,48,Medium,Send fee details,First reply in 11 min (Higher) | 1 follow-up (Higher) | Website source (Lower),0.48282922972556996,1,True,0,121,174
+LW-0429,JEE,Instagram,Hyderabad,2601,107,3,0,16,Low,Follow up in 3 days,"Instagram source (Lower) | 2,601 min since enquiry (Lower) | 3 follow-ups (Higher)",0.15713880874867878,0,True,0,233,25
+LW-0443,UPSC,Walk-in,Bengaluru,2633,0,2,1,83,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.8297042469978025,1,True,0,33,22
+LW-0458,NEET,Referral,Pune,1303,67,3,1,77,High,Call today,Referral source (Higher) | 3 follow-ups (Higher) | First reply in 67 min (Lower),0.7655587401424055,1,True,0,58,143
+LW-0459,UPSC,Walk-in,Hyderabad,0,,0,0,37,Low,Follow up in 3 days,Walk-in source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.3670782635223755,0,True,0,145,272
+LW-0461,NEET,Website,Pune,1328,530,1,1,22,Low,Follow up in 3 days,First reply in 530 min (Lower) | 1 follow-up (Higher) | Website source (Lower),0.2195299614150627,0,False,0,193,141
+LW-0463,CAT,Referral,Hyderabad,0,,0,0,47,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.46646061745095035,1,False,0,123,273
+LW-0471,NEET,Instagram,Bengaluru,278,201,0,0,10,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | First reply in 201 min (Lower),0.0954096679195505,0,True,0,272,231
+LW-0472,NEET,Website,Hyderabad,217,91,0,1,27,Low,Follow up in 3 days,0 follow-ups (Lower) | 217 min since enquiry (Higher) | First reply in 91 min (Lower),0.26711692178538476,0,False,0,172,239
+LW-0488,JEE,Website,Hyderabad,0,,0,0,25,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.2525703308831015,0,True,0,178,274
+LW-0491,UPSC,Website,Pune,1454,13,2,0,51,Medium,Send fee details,2 follow-ups (Higher) | First reply in 13 min (Higher) | UPSC course (Lower),0.5125384688379936,1,False,0,110,134
+LW-0493,NEET,Referral,Bengaluru,737,188,0,0,57,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | First reply in 188 min (Lower),0.5652091510794939,1,False,0,102,194
+LW-0497,NEET,Instagram,Pune,1021,80,1,0,16,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 80 min (Lower) | 1 follow-up (Higher),0.1648206516696338,0,True,0,227,169
+LW-0510,JEE,Instagram,Hyderabad,2629,202,3,1,13,Low,Follow up in 3 days,"Instagram source (Lower) | 2,629 min since enquiry (Lower) | First reply in 202 min (Lower)",0.13344488067536425,0,False,0,244,23
+LW-0523,JEE,Walk-in,Bengaluru,1295,0,1,1,88,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | JEE course (Higher),0.8812408906171348,1,True,0,17,145
+LW-0529,UPSC,Website,Hyderabad,2075,221,1,0,18,Low,Follow up in 3 days,"First reply in 221 min (Lower) | UPSC course (Lower) | 2,075 min since enquiry (Lower)",0.17709722604605785,0,True,0,218,78
+LW-0536,JEE,Instagram,Hyderabad,2308,1053,3,0,10,Low,Follow up in 3 days,"Instagram source (Lower) | First reply in 1,053 min (Lower) | 3 follow-ups (Higher)",0.09560931354396496,0,True,0,271,51
+LW-0546,NEET,Instagram,Hyderabad,1710,5,2,0,38,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | First reply in 5 min (Higher),0.37960934604928087,0,True,0,142,108
+LW-0548,JEE,Referral,Hyderabad,0,,0,1,64,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.6357229149505166,1,True,0,90,275
+LW-0550,NEET,Walk-in,Hyderabad,0,,0,1,44,Medium,Send fee details,Walk-in source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.4359310712023124,0,False,0,133,276
+LW-0561,JEE,Instagram,Bengaluru,1125,923,1,0,11,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 923 min (Lower) | JEE course (Higher),0.11421707756900812,0,True,0,257,159
+LW-0571,JEE,Referral,Hyderabad,562,50,2,1,90,High,Call today,Referral source (Higher) | 2 follow-ups (Higher) | JEE course (Higher),0.8996925712427299,1,True,0,12,204
+LW-0573,NEET,Website,Hyderabad,0,,0,0,20,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.1985305034780924,0,True,0,203,277
+LW-0612,NEET,Website,Hyderabad,256,,0,1,19,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 256 min since enquiry (Higher),0.18614230037280927,0,False,0,217,236
+LW-0614,CAT,Website,Pune,1997,227,2,0,27,Low,Follow up in 3 days,2 follow-ups (Higher) | First reply in 227 min (Lower) | CAT course (Lower),0.26517085487083863,0,True,0,174,86
+LW-0621,UPSC,Website,Hyderabad,2471,18,0,0,18,Low,Follow up in 3 days,"0 follow-ups (Lower) | 2,471 min since enquiry (Lower) | UPSC course (Lower)",0.17613920919427709,0,True,0,219,36
+LW-0628,JEE,Walk-in,Hyderabad,440,0,2,1,95,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9460637652265655,1,True,0,1,212
+LW-0630,UPSC,Walk-in,Hyderabad,1993,0,1,0,77,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | UPSC course (Lower),0.7665806097939555,1,False,0,57,87
+LW-0632,UPSC,Instagram,Pune,1457,53,2,0,21,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | UPSC course (Lower),0.20839052558035645,0,True,0,198,132
+LW-0641,UPSC,Instagram,Hyderabad,0,,0,1,6,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.06439168744754124,0,False,0,292,278
+LW-0642,UPSC,Website,Hyderabad,665,20,1,1,40,Medium,Send fee details,UPSC course (Lower) | First reply in 20 min (Higher) | 665 min since enquiry (Higher),0.3977009017400494,0,False,0,138,197
+LW-0646,UPSC,Website,Bengaluru,2492,27,4,0,22,Low,Follow up in 3 days,"2,492 min since enquiry (Lower) | UPSC course (Lower) | First reply in 27 min (Higher)",0.22352303482719685,0,True,0,190,33
+LW-0653,NEET,Website,Hyderabad,2448,16,2,1,49,Medium,Send fee details,"2 follow-ups (Higher) | 2,448 min since enquiry (Lower) | First reply in 16 min (Higher)",0.4928461860729596,1,True,0,116,39
+LW-0654,JEE,Website,Hyderabad,0,,0,0,25,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.2525703308831015,0,True,0,179,279
+LW-0659,NEET,Referral,Pune,198,25,0,0,73,High,Call today,Referral source (Higher) | 0 follow-ups (Lower) | 198 min since enquiry (Higher),0.7317941313572363,1,False,0,67,242
+LW-0675,NEET,Instagram,Chennai,1618,10,1,0,23,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 10 min (Higher) | 1 follow-up (Higher),0.2258973581990359,0,True,0,189,115
+LW-0681,JEE,Website,Bengaluru,1519,227,3,1,36,Low,Follow up in 3 days,First reply in 227 min (Lower) | 3 follow-ups (Higher) | JEE course (Higher),0.3624130439895981,0,False,0,147,126
+LW-0685,NEET,Walk-in,Bengaluru,0,,0,0,44,Medium,Send fee details,Walk-in source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.4359310712023124,0,True,0,134,280
+LW-0689,UPSC,Walk-in,Bengaluru,1187,0,2,1,88,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.8843319646663459,1,True,0,14,154
+LW-0691,JEE,Website,Pune,0,,0,0,25,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.2525703308831015,0,True,0,180,281
+LW-0708,UPSC,Walk-in,Pune,1248,0,2,1,88,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.8823734404842236,1,True,0,15,150
+LW-0711,CAT,Website,Bengaluru,2545,5,3,1,37,Low,Follow up in 3 days,"First reply in 5 min (Higher) | 2,545 min since enquiry (Lower) | CAT course (Lower)",0.371867452236053,0,False,0,143,29
+LW-0716,JEE,Walk-in,Hyderabad,0,,0,1,51,Medium,Send fee details,Walk-in source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.5132122659175229,1,True,0,109,282
+LW-0719,NEET,Referral,Pune,2405,81,4,1,60,Medium,Send fee details,"Referral source (Higher) | 2,405 min since enquiry (Lower) | First reply in 81 min (Lower)",0.5987115394884891,1,True,0,95,43
+LW-0722,NEET,Website,Pune,1003,18,2,1,60,Medium,Send fee details,2 follow-ups (Higher) | First reply in 18 min (Higher) | Website source (Lower),0.5961604297610215,1,True,0,97,172
+LW-0724,CAT,Instagram,Chennai,1842,55,0,0,6,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | CAT course (Lower),0.06028928833156452,0,True,0,296,96
+LW-0732,JEE,Walk-in,Bengaluru,1034,0,0,1,82,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.8163344005219708,1,True,0,39,167
+LW-0738,JEE,Instagram,Hyderabad,1594,40,2,1,33,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | JEE course (Higher),0.33179209011372834,0,False,0,154,118
+LW-0744,JEE,Website,Hyderabad,149,5,1,0,67,Medium,Send fee details,First reply in 5 min (Higher) | 149 min since enquiry (Higher) | JEE course (Higher),0.66941294282119,1,False,0,79,247
+LW-0750,UPSC,Referral,Hyderabad,819,156,0,0,50,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | First reply in 156 min (Lower),0.5008318108985276,1,False,0,113,186
+LW-0766,JEE,Website,Hyderabad,0,,0,0,25,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.2525703308831015,0,True,0,181,283
+LW-0775,JEE,Website,Hyderabad,413,13,0,0,45,Medium,Send fee details,0 follow-ups (Lower) | First reply in 13 min (Higher) | JEE course (Higher),0.4463240209224725,1,False,0,130,215
+LW-0788,JEE,Instagram,Chennai,385,,0,1,10,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.09988115108030171,0,False,0,269,218
+LW-0792,NEET,Referral,Hyderabad,2186,17,2,1,84,High,Call today,"Referral source (Higher) | 2 follow-ups (Higher) | 2,186 min since enquiry (Lower)",0.8426788514582765,1,True,0,31,66
+LW-0794,JEE,Website,Bengaluru,2285,9,1,1,47,Medium,Send fee details,"First reply in 9 min (Higher) | 2,285 min since enquiry (Lower) | JEE course (Higher)",0.47309457593105236,1,True,0,122,53
+LW-0828,JEE,Walk-in,Pune,2727,0,2,1,90,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.8958438773713345,1,True,0,13,15
+LW-0834,NEET,Website,Chennai,1296,173,1,0,28,Low,Follow up in 3 days,First reply in 173 min (Lower) | 1 follow-up (Higher) | Website source (Lower),0.2817307263412882,0,True,0,166,144
+LW-0837,UPSC,Instagram,Hyderabad,345,2,0,0,21,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 2 min (Higher) | 0 follow-ups (Lower),0.20746487754088194,0,True,0,199,222
+LW-0843,NEET,Instagram,Hyderabad,0,,0,0,8,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.08400512241139226,0,True,0,280,284
+LW-0846,CAT,Instagram,Hyderabad,1929,85,1,0,9,Low,Follow up in 3 days,"Instagram source (Lower) | CAT course (Lower) | 1,929 min since enquiry (Lower)",0.0908176236819104,0,True,0,274,92
+LW-0859,NEET,Website,Hyderabad,2671,11,2,0,50,Medium,Send fee details,"2 follow-ups (Higher) | 2,671 min since enquiry (Lower) | First reply in 11 min (Higher)",0.5006472262170772,1,False,0,114,19
+LW-0864,NEET,Referral,Bengaluru,1272,247,1,0,65,Medium,Send fee details,Referral source (Higher) | First reply in 247 min (Lower) | 1 follow-up (Higher),0.6481545229924345,1,False,0,84,149
+LW-0891,JEE,Referral,Hyderabad,53,,0,0,63,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.6318899085062587,1,False,0,91,259
+LW-0901,NEET,Instagram,Pune,325,203,1,0,16,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 203 min (Lower) | 325 min since enquiry (Higher),0.15803242065562698,0,True,0,231,226
+LW-0905,CAT,Instagram,Chennai,2660,36,3,0,11,Low,Follow up in 3 days,"Instagram source (Lower) | 2,660 min since enquiry (Lower) | CAT course (Lower)",0.11109707506829102,0,True,0,261,21
+LW-0919,JEE,Referral,Bengaluru,264,30,0,1,78,High,Call today,Referral source (Higher) | 0 follow-ups (Lower) | JEE course (Higher),0.7760655353230729,1,True,0,53,234
+LW-0926,JEE,Instagram,Hyderabad,2060,300,2,0,19,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | First reply in 300 min (Lower),0.19440836206596498,0,True,0,210,80
+LW-0929,NEET,Walk-in,Chennai,0,,0,0,44,Medium,Send fee details,Walk-in source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.4359310712023124,0,True,0,135,285
+LW-0942,UPSC,Walk-in,Hyderabad,1157,0,1,1,81,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | UPSC course (Lower),0.8099371405374423,1,True,0,42,157
+LW-0943,JEE,Website,Pune,180,14,0,1,46,Medium,Send fee details,0 follow-ups (Lower) | First reply in 14 min (Higher) | 180 min since enquiry (Higher),0.4593705988995472,1,True,0,127,243
+LW-0947,UPSC,Walk-in,Pune,1964,0,2,1,86,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.8571715671956536,1,True,0,22,89
+LW-0955,CAT,Instagram,Hyderabad,750,6,2,0,35,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | First reply in 6 min (Higher),0.35039874105168867,0,True,0,151,193
+LW-0958,NEET,Referral,Hyderabad,711,26,0,1,70,High,Call today,Referral source (Higher) | 0 follow-ups (Lower) | 711 min since enquiry (Higher),0.6969851751552762,1,True,0,73,196
+LW-0979,NEET,Instagram,Bengaluru,780,158,1,1,15,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 158 min (Lower) | 780 min since enquiry (Higher),0.1489737018661303,0,False,0,239,190
+LW-0987,JEE,Referral,Chennai,1672,16,1,1,83,High,Call today,Referral source (Higher) | JEE course (Higher) | First reply in 16 min (Higher),0.8280234199388041,1,True,0,34,111
+LW-0994,JEE,Instagram,Hyderabad,1273,33,0,0,15,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | JEE course (Higher),0.1501207827058575,0,True,0,237,148
+LW-1010,NEET,Website,Pune,2227,14,2,1,52,Medium,Send fee details,"2 follow-ups (Higher) | First reply in 14 min (Higher) | 2,227 min since enquiry (Lower)",0.5190983393959367,1,True,0,108,58
+LW-1044,NEET,Instagram,Hyderabad,1293,64,1,0,16,Low,Follow up in 3 days,Instagram source (Lower) | 1 follow-up (Higher) | First reply in 64 min (Lower),0.1619316045149813,0,True,0,230,147
+LW-1047,JEE,Instagram,Hyderabad,2602,32,2,0,28,Low,Follow up in 3 days,"Instagram source (Lower) | 2 follow-ups (Higher) | 2,602 min since enquiry (Lower)",0.27859671884082626,0,True,0,168,24
+LW-1064,NEET,Website,Hyderabad,2859,198,4,0,16,Low,Follow up in 3 days,"2,859 min since enquiry (Lower) | First reply in 198 min (Lower) | Website source (Lower)",0.16253688793600418,0,True,0,229,2
+LW-1065,JEE,Instagram,Bengaluru,884,180,0,0,11,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | First reply in 180 min (Lower),0.10950132300029677,0,True,0,263,182
+LW-1066,CAT,Instagram,Pune,2030,51,2,0,17,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | CAT course (Lower),0.16856024192829344,0,True,0,224,82
+LW-1068,UPSC,Walk-in,Hyderabad,146,0,0,0,76,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.7632853043915389,1,False,0,59,248
+LW-1071,CAT,Referral,Hyderabad,1463,107,0,1,45,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | CAT course (Lower),0.4544357271342035,1,True,0,128,130
+LW-1073,NEET,Website,Pune,1340,96,1,0,31,Low,Follow up in 3 days,First reply in 96 min (Lower) | 1 follow-up (Higher) | Website source (Lower),0.3141748395787676,0,True,0,157,138
+LW-1074,CAT,Instagram,Pune,355,184,1,0,12,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 184 min (Lower) | CAT course (Lower),0.11560956333206747,0,True,0,255,221
+LW-1076,JEE,Website,Hyderabad,1691,102,1,0,36,Low,Follow up in 3 days,JEE course (Higher) | First reply in 102 min (Lower) | 1 follow-up (Higher),0.3550664622309234,0,True,0,149,109
+LW-1082,CAT,Referral,Pune,2570,121,4,0,46,Medium,Send fee details,"Referral source (Higher) | 2,570 min since enquiry (Lower) | CAT course (Lower)",0.46335934779964394,1,False,0,125,27
+LW-1090,NEET,Website,Hyderabad,0,,0,0,20,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.1985305034780924,0,True,0,204,286
+LW-1091,JEE,Website,Pune,204,,0,0,24,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 204 min since enquiry (Higher),0.24076003815821767,0,True,0,188,241
+LW-1119,JEE,Walk-in,Hyderabad,1907,0,1,1,86,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | JEE course (Higher),0.8597884296054247,1,True,0,20,94
+LW-1134,UPSC,Referral,Pune,1657,200,1,0,57,Medium,Send fee details,Referral source (Higher) | First reply in 200 min (Lower) | UPSC course (Lower),0.56577572399703,1,False,0,100,112
+LW-1136,JEE,Website,Pune,1445,266,1,0,31,Low,Follow up in 3 days,First reply in 266 min (Lower) | JEE course (Higher) | 1 follow-up (Higher),0.3109770148593819,0,True,0,158,135
+LW-1138,NEET,Referral,Hyderabad,0,,0,0,56,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.5612641948467274,1,False,0,104,287
+LW-1139,JEE,Website,Hyderabad,2168,86,1,0,33,Low,Follow up in 3 days,"JEE course (Higher) | 2,168 min since enquiry (Lower) | First reply in 86 min (Lower)",0.33255070146376564,0,True,0,153,68
+LW-1159,NEET,Website,Pune,41,,0,0,20,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 41 min since enquiry (Higher),0.19650551727547408,0,True,0,208,260
+LW-1166,CAT,Instagram,Chennai,2159,1145,4,0,4,Low,Follow up in 3 days,"Instagram source (Lower) | First reply in 1,145 min (Lower) | CAT course (Lower)",0.03551093190334246,0,True,0,300,70
+LW-1176,UPSC,Referral,Hyderabad,2785,60,2,1,70,High,Call today,"Referral source (Higher) | 2 follow-ups (Higher) | 2,785 min since enquiry (Lower)",0.7009296787459603,1,True,0,71,12
+LW-1179,JEE,Referral,Pune,947,52,1,1,81,High,Call today,Referral source (Higher) | JEE course (Higher) | 1 follow-up (Higher),0.8128858813649253,1,True,0,41,179
+LW-1180,JEE,Instagram,Pune,1480,403,1,0,13,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 403 min (Lower) | JEE course (Higher),0.1278812730075436,0,True,0,249,128
+LW-1191,NEET,Walk-in,Chennai,2222,0,1,1,80,High,Call today,"First reply in 0 min (Higher) | Walk-in source (Higher) | 2,222 min since enquiry (Lower)",0.8029485434397245,1,True,0,48,61
+LW-1209,JEE,Referral,Hyderabad,2375,460,3,1,65,Medium,Send fee details,Referral source (Higher) | First reply in 460 min (Lower) | 3 follow-ups (Higher),0.6471704473901416,1,True,0,85,46
+LW-1214,NEET,Instagram,Bengaluru,2495,56,2,0,20,Low,Follow up in 3 days,"Instagram source (Lower) | 2 follow-ups (Higher) | 2,495 min since enquiry (Lower)",0.19994348269201098,0,True,0,201,32
+LW-1217,JEE,Walk-in,Hyderabad,1571,0,2,1,92,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9249847862835219,1,True,0,4,122
+LW-1229,CAT,Instagram,Hyderabad,524,15,1,1,20,Low,Follow up in 3 days,Instagram source (Lower) | CAT course (Lower) | First reply in 15 min (Higher),0.20105607078628976,0,False,0,200,207
+LW-1234,NEET,Referral,Pune,1187,38,0,1,64,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | First reply in 38 min (Higher),0.6406884166090924,1,True,0,87,155
+LW-1237,JEE,Website,Hyderabad,2709,55,2,0,46,Medium,Send fee details,"2 follow-ups (Higher) | 2,709 min since enquiry (Lower) | JEE course (Higher)",0.4640543805381279,1,False,0,124,17
+LW-1242,JEE,Instagram,Hyderabad,2329,209,4,1,10,Low,Follow up in 3 days,"Instagram source (Lower) | First reply in 209 min (Lower) | 2,329 min since enquiry (Lower)",0.10220577664337217,0,False,0,268,49
+LW-1243,NEET,Website,Hyderabad,978,195,1,0,29,Low,Follow up in 3 days,First reply in 195 min (Lower) | 1 follow-up (Higher) | Website source (Lower),0.29499991528446745,0,True,0,163,175
+LW-1245,JEE,Referral,Pune,717,28,0,1,75,High,Call today,Referral source (Higher) | 0 follow-ups (Lower) | JEE course (Higher),0.7541756733457974,1,True,0,61,195
+LW-1249,CAT,Website,Hyderabad,1779,20,1,0,30,Low,Follow up in 3 days,"CAT course (Lower) | First reply in 20 min (Higher) | 1,779 min since enquiry (Lower)",0.29822762603140185,0,True,0,162,104
+LW-1250,CAT,Instagram,Bengaluru,0,,0,0,6,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.05897885639368627,0,True,0,297,288
+LW-1279,CAT,Walk-in,Hyderabad,157,0,0,0,75,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.745314048465584,1,False,0,63,246
+LW-1291,NEET,Walk-in,Hyderabad,270,0,0,0,81,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.8052156525971566,1,False,0,46,233
+LW-1294,JEE,Instagram,Chennai,0,,0,0,11,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.11119629895228678,0,True,0,258,289
+LW-1303,UPSC,Walk-in,Chennai,1676,0,3,0,82,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 3 follow-ups (Higher),0.8169681561101777,1,False,0,38,110
+LW-1315,JEE,Walk-in,Hyderabad,2262,0,2,1,91,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9086091635805155,1,True,0,8,54
+LW-1321,NEET,Referral,Hyderabad,0,,0,1,56,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.5612641948467274,1,True,0,105,290
+LW-1322,NEET,Instagram,Chennai,958,17,0,0,15,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | First reply in 17 min (Higher),0.1465158843702243,0,True,0,241,178
+LW-1325,JEE,Instagram,Hyderabad,941,24,1,1,28,Low,Follow up in 3 days,Instagram source (Lower) | JEE course (Higher) | First reply in 24 min (Higher),0.27939670422024937,0,False,0,167,180
+LW-1339,CAT,Walk-in,Bengaluru,2554,0,4,1,68,Medium,Send fee details,"First reply in 0 min (Higher) | Walk-in source (Higher) | 2,554 min since enquiry (Lower)",0.6776481612691482,1,True,0,77,28
+LW-1345,CAT,Instagram,Hyderabad,1840,6,4,0,15,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 6 min (Higher) | CAT course (Lower),0.1507766326013092,0,True,0,236,97
+LW-1352,UPSC,Referral,Bengaluru,396,297,0,0,49,Medium,Send fee details,Referral source (Higher) | First reply in 297 min (Lower) | 0 follow-ups (Lower),0.4874700468234338,1,False,0,119,217
+LW-1367,JEE,Instagram,Pune,0,,0,0,11,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.11119629895228678,0,True,0,259,291
+LW-1374,UPSC,Referral,Pune,2714,7,3,0,75,High,Call today,"Referral source (Higher) | First reply in 7 min (Higher) | 2,714 min since enquiry (Lower)",0.745609460152061,1,False,0,62,16
+LW-1378,CAT,Website,Chennai,1607,62,2,1,37,Low,Follow up in 3 days,2 follow-ups (Higher) | CAT course (Lower) | Website source (Lower),0.37147274723539975,0,False,0,144,117
+LW-1383,NEET,Website,Bengaluru,0,,0,0,20,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.1985305034780924,0,True,0,205,292
+LW-1391,CAT,Referral,Pune,73,41,0,1,63,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | CAT course (Lower),0.6279423320756831,1,True,0,92,256
+LW-1423,NEET,Instagram,Bengaluru,1782,67,3,0,17,Low,Follow up in 3 days,"Instagram source (Lower) | 3 follow-ups (Higher) | 1,782 min since enquiry (Lower)",0.16780230962873166,0,True,0,225,103
+LW-1424,NEET,Instagram,Hyderabad,2467,147,4,0,8,Low,Follow up in 3 days,"Instagram source (Lower) | 2,467 min since enquiry (Lower) | First reply in 147 min (Lower)",0.08125957922262064,0,True,0,283,37
+LW-1428,JEE,Website,Bengaluru,1816,6,4,0,49,Medium,Send fee details,"First reply in 6 min (Higher) | JEE course (Higher) | 1,816 min since enquiry (Lower)",0.49094893972759757,1,False,0,117,101
+LW-1439,CAT,Referral,Bengaluru,1039,8,0,1,66,Medium,Send fee details,Referral source (Higher) | First reply in 8 min (Higher) | 0 follow-ups (Lower),0.6609936242328184,1,True,0,82,166
+LW-1440,CAT,Instagram,Hyderabad,1295,127,3,0,12,Low,Follow up in 3 days,Instagram source (Lower) | CAT course (Lower) | 3 follow-ups (Higher),0.11784002901251522,0,True,0,252,146
+LW-1454,CAT,Referral,Hyderabad,100,79,0,0,58,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | CAT course (Lower),0.58144468512032,1,False,0,99,254
+LW-1467,NEET,Instagram,Bengaluru,608,67,0,0,12,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | 608 min since enquiry (Higher),0.11533406969267657,0,True,0,256,199
+LW-1469,UPSC,Walk-in,Pune,1332,0,4,1,77,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | UPSC course (Lower),0.7715943351539437,1,True,0,56,140
+LW-1472,JEE,Instagram,Hyderabad,2814,199,4,0,9,Low,Follow up in 3 days,"Instagram source (Lower) | 2,814 min since enquiry (Lower) | First reply in 199 min (Lower)",0.09030024591069599,0,True,0,275,6
+LW-1484,JEE,Instagram,Hyderabad,1043,464,0,0,8,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 464 min (Lower) | 0 follow-ups (Lower),0.08179827015125335,0,True,0,282,165
+LW-1486,JEE,Website,Bengaluru,175,,0,0,24,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 175 min since enquiry (Higher),0.2424157180936125,0,True,0,187,245
+LW-1487,CAT,Instagram,Bengaluru,2198,1234,1,0,4,Low,Follow up in 3 days,"Instagram source (Lower) | First reply in 1,234 min (Lower) | CAT course (Lower)",0.04078516158523849,0,True,0,299,64
+LW-1489,CAT,Walk-in,Pune,2764,0,2,0,81,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.8098658375969309,1,False,0,43,14
+LW-1492,UPSC,Referral,Chennai,284,24,0,1,67,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | 284 min since enquiry (Higher),0.6684550467529684,1,True,0,80,230
+LW-1512,JEE,Instagram,Pune,235,,0,0,10,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.10416261541752185,0,True,0,265,237
+LW-1514,UPSC,Website,Hyderabad,2301,35,4,0,22,Low,Follow up in 3 days,"2,301 min since enquiry (Lower) | UPSC course (Lower) | Website source (Lower)",0.2212511649357333,0,True,0,192,52
+LW-1518,CAT,Referral,Hyderabad,1192,45,0,0,54,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | CAT course (Lower),0.5370365934532533,1,False,0,106,153
+LW-1523,CAT,Referral,Pune,766,58,3,1,73,High,Call today,Referral source (Higher) | CAT course (Lower) | 3 follow-ups (Higher),0.733239254985467,1,True,0,66,191
+LW-1530,JEE,Instagram,Bengaluru,914,156,1,0,19,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 156 min (Lower) | JEE course (Higher),0.18690998798872518,0,True,0,215,181
+LW-1538,UPSC,Instagram,Chennai,2361,50,4,0,9,Low,Follow up in 3 days,"Instagram source (Lower) | 2,361 min since enquiry (Lower) | UPSC course (Lower)",0.0853791128436356,0,True,0,277,47
+LW-1558,NEET,Website,Hyderabad,1023,41,0,0,26,Low,Follow up in 3 days,"0 follow-ups (Lower) | Website source (Lower) | 1,023 min since enquiry (Higher)",0.26235450985201264,0,True,0,175,168
+LW-1561,CAT,Instagram,Bengaluru,802,26,1,0,17,Low,Follow up in 3 days,Instagram source (Lower) | CAT course (Lower) | First reply in 26 min (Higher),0.16553615788578954,0,True,0,226,189
+LW-1564,CAT,Walk-in,Hyderabad,1107,0,0,1,69,Medium,Send fee details,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.68519567017674,1,True,0,76,162
+LW-1568,JEE,Instagram,Hyderabad,176,75,0,1,16,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | 176 min since enquiry (Higher),0.16460357485154756,0,False,0,228,244
+LW-1572,NEET,Referral,Hyderabad,1455,26,0,1,65,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | First reply in 26 min (Higher),0.6459195960465446,1,True,0,86,133
+LW-1581,CAT,Website,Chennai,1008,155,2,0,35,Low,Follow up in 3 days,2 follow-ups (Higher) | CAT course (Lower) | First reply in 155 min (Lower),0.35402759042230525,0,True,0,150,171
+LW-1589,JEE,Website,Pune,413,334,0,0,24,Low,Follow up in 3 days,First reply in 334 min (Lower) | 0 follow-ups (Lower) | JEE course (Higher),0.24352910786572296,0,True,0,183,216
+LW-1590,JEE,Walk-in,Chennai,1820,0,2,1,92,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9194203747165062,1,True,0,6,100
+LW-1594,NEET,Referral,Hyderabad,2226,1465,2,0,60,Medium,Send fee details,"Referral source (Higher) | First reply in 1,465 min (Lower) | 2 follow-ups (Higher)",0.597207691009408,1,False,0,96,59
+LW-1596,UPSC,Website,Chennai,548,31,0,0,25,Low,Follow up in 3 days,0 follow-ups (Lower) | UPSC course (Lower) | 548 min since enquiry (Higher),0.2508242464944837,0,True,0,182,206
+LW-1609,NEET,Walk-in,Pune,61,0,0,1,82,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.8152274849270136,1,True,0,40,258
+LW-1612,UPSC,Walk-in,Chennai,2226,0,3,1,79,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 3 follow-ups (Higher),0.7899392441141023,1,True,0,49,60
+LW-1614,NEET,Website,Chennai,0,,0,0,20,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.1985305034780924,0,True,0,206,293
+LW-1615,UPSC,Instagram,Chennai,0,,0,0,6,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.06439168744754124,0,True,0,293,294
+LW-1617,JEE,Walk-in,Pune,1961,0,1,0,86,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | JEE course (Higher),0.8577476532645449,1,False,0,21,90
+LW-1623,UPSC,Instagram,Chennai,1823,254,3,0,9,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 254 min (Lower) | 3 follow-ups (Higher),0.09251975886920306,0,True,0,273,99
+LW-1627,NEET,Website,Chennai,300,7,0,0,42,Medium,Send fee details,First reply in 7 min (Higher) | 0 follow-ups (Lower) | 300 min since enquiry (Higher),0.4184606254224304,0,True,0,136,228
+LW-1631,NEET,Referral,Pune,1146,209,1,1,67,Medium,Send fee details,Referral source (Higher) | First reply in 209 min (Lower) | 1 follow-up (Higher),0.6678065802954887,1,True,0,81,158
+LW-1634,UPSC,Instagram,Hyderabad,1827,398,2,0,12,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | First reply in 398 min (Lower),0.11628121642406097,0,True,0,253,98
+LW-1647,JEE,Walk-in,Pune,1334,0,3,1,90,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 3 follow-ups (Higher),0.9002621445846889,1,True,0,11,139
+LW-1649,CAT,Walk-in,Pune,2213,0,4,1,70,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | CAT course (Lower),0.7004078287684288,1,True,0,72,62
+LW-1652,JEE,Walk-in,Pune,1608,0,2,1,92,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 2 follow-ups (Higher),0.9241808653991517,1,True,0,5,116
+LW-1662,NEET,Website,Hyderabad,1423,25,1,0,40,Medium,Send fee details,First reply in 25 min (Higher) | 1 follow-up (Higher) | Website source (Lower),0.39510310361887635,0,True,0,139,136
+LW-1678,NEET,Instagram,Pune,2833,132,2,0,15,Low,Follow up in 3 days,"Instagram source (Lower) | 2 follow-ups (Higher) | 2,833 min since enquiry (Lower)",0.14970492876282504,0,True,0,238,4
+LW-1683,UPSC,Instagram,Hyderabad,1468,481,2,0,12,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | First reply in 481 min (Lower),0.12229266377252754,0,True,0,251,129
+LW-1686,JEE,Referral,Hyderabad,2082,53,3,1,79,High,Call today,Referral source (Higher) | 3 follow-ups (Higher) | JEE course (Higher),0.7888254507063961,1,True,0,51,77
+LW-1688,NEET,Website,Hyderabad,978,,0,0,15,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | Website source (Lower),0.15443258206998325,0,True,0,235,176
+LW-1689,NEET,Instagram,Bengaluru,0,,0,0,8,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.08400512241139226,0,True,0,281,295
+LW-1695,NEET,Website,Chennai,222,20,0,0,36,Low,Follow up in 3 days,0 follow-ups (Lower) | 222 min since enquiry (Higher) | First reply in 20 min (Higher),0.35806106823781425,0,True,0,148,238
+LW-1699,CAT,Referral,Bengaluru,1123,679,1,0,50,Medium,Send fee details,Referral source (Higher) | First reply in 679 min (Lower) | CAT course (Lower),0.4962785134852917,1,False,0,115,160
+LW-1703,JEE,Instagram,Hyderabad,2403,15,1,0,22,Low,Follow up in 3 days,"Instagram source (Lower) | 2,403 min since enquiry (Lower) | First reply in 15 min (Higher)",0.2185735327771141,0,True,0,194,44
+LW-1712,NEET,Website,Pune,971,59,4,0,33,Low,Follow up in 3 days,Website source (Lower) | 971 min since enquiry (Higher) | First reply in 59 min (Lower),0.33080260163370134,0,True,0,155,177
+LW-1716,UPSC,Website,Hyderabad,0,,0,0,16,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.15675366963232,0,True,0,234,296
+LW-1720,UPSC,Instagram,Hyderabad,0,,0,0,6,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.06439168744754124,0,True,0,294,297
+LW-1722,JEE,Instagram,Hyderabad,627,179,1,1,19,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 179 min (Lower) | JEE course (Higher),0.1946134035509342,0,False,0,209,198
+LW-1731,CAT,Website,Hyderabad,876,107,1,0,26,Low,Follow up in 3 days,CAT course (Lower) | First reply in 107 min (Lower) | 1 follow-up (Higher),0.2596481383522792,0,True,0,177,183
+LW-1732,JEE,Website,Bengaluru,1021,644,1,0,29,Low,Follow up in 3 days,First reply in 644 min (Lower) | JEE course (Higher) | 1 follow-up (Higher),0.28528042122507474,0,True,0,164,170
+LW-1743,JEE,Website,Bengaluru,1090,,0,0,19,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | JEE course (Higher),0.1939420988256096,0,True,0,212,164
+LW-1761,JEE,Website,Hyderabad,2786,21,2,0,53,Medium,Send fee details,"2 follow-ups (Higher) | 2,786 min since enquiry (Lower) | JEE course (Higher)",0.5254974888313572,1,False,0,107,11
+LW-1768,JEE,Walk-in,Chennai,2310,0,4,1,82,High,Call today,"First reply in 0 min (Higher) | Walk-in source (Higher) | 2,310 min since enquiry (Lower)",0.8190941965982087,1,True,0,36,50
+LW-1770,UPSC,Instagram,Chennai,0,,0,0,6,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.06439168744754124,0,True,0,295,298
+LW-1776,NEET,Instagram,Hyderabad,762,37,0,0,13,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | 762 min since enquiry (Higher),0.12818149541285317,0,True,0,247,192
+LW-1788,UPSC,Referral,Bengaluru,605,187,0,0,50,Medium,Send fee details,Referral source (Higher) | 0 follow-ups (Lower) | First reply in 187 min (Lower),0.5044789774281098,1,False,0,112,201
+LW-1791,UPSC,Walk-in,Bengaluru,295,0,0,1,75,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.7547942768506054,1,True,0,60,229
+LW-1797,NEET,Instagram,Pune,2490,25,1,0,15,Low,Follow up in 3 days,"Instagram source (Lower) | 2,490 min since enquiry (Lower) | First reply in 25 min (Higher)",0.14779275699496922,0,True,0,240,34
+LW-1798,JEE,Website,Bengaluru,1734,19,2,0,61,Medium,Send fee details,2 follow-ups (Higher) | JEE course (Higher) | First reply in 19 min (Higher),0.6124059060466316,1,False,0,93,107
+LW-1803,JEE,Walk-in,Bengaluru,2246,0,3,1,87,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 3 follow-ups (Higher),0.8716872741977213,1,True,0,19,56
+LW-1812,NEET,Referral,Hyderabad,2354,16,1,1,74,High,Call today,"Referral source (Higher) | 2,354 min since enquiry (Lower) | First reply in 16 min (Higher)",0.7405093004051081,1,True,0,64,48
+LW-1815,UPSC,Instagram,Pune,2397,74,3,0,11,Low,Follow up in 3 days,"Instagram source (Lower) | 3 follow-ups (Higher) | 2,397 min since enquiry (Lower)",0.10829048171188342,0,True,0,264,45
+LW-1828,NEET,Walk-in,Hyderabad,2131,0,1,0,81,High,Call today,"First reply in 0 min (Higher) | Walk-in source (Higher) | 2,131 min since enquiry (Lower)",0.8073965397872315,1,False,0,44,72
+LW-1829,CAT,Website,Pune,206,,0,0,14,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | CAT course (Lower),0.13701018401022025,0,True,0,243,240
+LW-1835,JEE,Walk-in,Pune,134,0,0,1,85,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 0 follow-ups (Lower),0.8547246632167771,1,True,0,25,251
+LW-1837,JEE,Instagram,Bengaluru,260,,0,0,10,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.10343794410905209,0,True,0,267,235
+LW-1839,UPSC,Website,Pune,2024,15,3,0,37,Low,Follow up in 3 days,3 follow-ups (Higher) | First reply in 15 min (Higher) | UPSC course (Lower),0.36543608934206906,0,True,0,146,84
+LW-1849,NEET,Walk-in,Hyderabad,1586,0,4,1,81,High,Call today,"First reply in 0 min (Higher) | Walk-in source (Higher) | 1,586 min since enquiry (Lower)",0.8061629908173639,1,True,0,45,120
+LW-1859,JEE,Instagram,Pune,142,94,0,0,16,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | 142 min since enquiry (Higher),0.15732319005675965,0,True,0,232,249
+LW-1861,NEET,Instagram,Chennai,2019,3,2,0,38,Low,Follow up in 3 days,Instagram source (Lower) | 2 follow-ups (Higher) | First reply in 3 min (Higher),0.3845513576183776,0,True,0,141,85
+LW-1863,CAT,Instagram,Chennai,1194,49,1,0,13,Low,Follow up in 3 days,Instagram source (Lower) | CAT course (Lower) | 1 follow-up (Higher),0.12809783441893988,0,True,0,248,152
+LW-1883,NEET,Instagram,Bengaluru,2704,13,0,0,10,Low,Follow up in 3 days,"Instagram source (Lower) | 2,704 min since enquiry (Lower) | 0 follow-ups (Lower)",0.0967738945356412,0,True,0,270,18
+LW-1897,NEET,Walk-in,Hyderabad,2812,0,4,1,74,High,Call today,"First reply in 0 min (Higher) | Walk-in source (Higher) | 2,812 min since enquiry (Lower)",0.7394756564974336,1,True,0,65,7
+LW-1898,JEE,Instagram,Bengaluru,2061,43,3,1,22,Low,Follow up in 3 days,Instagram source (Lower) | 3 follow-ups (Higher) | JEE course (Higher),0.22238543627153093,0,False,0,191,79
+LW-1906,NEET,Instagram,Bengaluru,344,,0,1,8,Low,Follow up in 3 days,Instagram source (Lower) | No reply yet (Lower) | 0 follow-ups (Lower),0.07611629363697167,0,False,0,287,223
+LW-1929,JEE,Referral,Bengaluru,1921,22,4,0,77,High,Call today,Referral source (Higher) | JEE course (Higher) | First reply in 22 min (Higher),0.7736384358772916,1,False,0,55,93
+LW-1932,NEET,Instagram,Hyderabad,1627,481,1,1,9,Low,Follow up in 3 days,Instagram source (Lower) | First reply in 481 min (Lower) | 1 follow-up (Higher),0.08889389949018456,0,False,0,276,114
+LW-1934,UPSC,Referral,Hyderabad,1549,20,1,1,72,High,Call today,Referral source (Higher) | UPSC course (Lower) | First reply in 20 min (Higher),0.7213743200026468,1,True,0,69,124
+LW-1941,JEE,Referral,Chennai,2121,4,3,1,88,High,Call today,Referral source (Higher) | First reply in 4 min (Higher) | 3 follow-ups (Higher),0.880125481948121,1,True,0,18,73
+LW-1945,UPSC,Referral,Hyderabad,2028,1259,1,1,41,Medium,Send fee details,"Referral source (Higher) | First reply in 1,259 min (Lower) | UPSC course (Lower)",0.40573704200402927,0,False,0,137,83
+LW-1949,JEE,Website,Hyderabad,848,12,1,1,57,Medium,Send fee details,First reply in 12 min (Higher) | JEE course (Higher) | 1 follow-up (Higher),0.5656678626655635,1,True,0,101,184
+LW-1957,NEET,Website,Pune,2181,17,2,0,51,Medium,Send fee details,"2 follow-ups (Higher) | 2,181 min since enquiry (Lower) | First reply in 17 min (Higher)",0.5095129071132292,1,False,0,111,67
+LW-1959,UPSC,Referral,Chennai,0,,0,0,49,Medium,Send fee details,Referral source (Higher) | No reply yet (Lower) | 0 follow-ups (Lower),0.48980514610741294,1,False,0,118,299
+LW-1963,NEET,Instagram,Pune,124,78,0,0,13,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | 124 min since enquiry (Higher),0.1267606635818228,0,True,0,250,252
+LW-1964,JEE,Walk-in,Hyderabad,2781,0,3,0,85,High,Call today,"First reply in 0 min (Higher) | Walk-in source (Higher) | 2,781 min since enquiry (Lower)",0.8518586291852489,1,False,0,27,13
+LW-1971,JEE,Website,Hyderabad,2834,195,4,0,21,Low,Follow up in 3 days,"2,834 min since enquiry (Lower) | First reply in 195 min (Lower) | JEE course (Higher)",0.2113616612057276,0,True,0,195,3
+LW-1973,UPSC,Instagram,Pune,554,147,0,0,7,Low,Follow up in 3 days,Instagram source (Lower) | 0 follow-ups (Lower) | First reply in 147 min (Lower),0.07361374628198111,0,True,0,288,205
+LW-1989,CAT,Website,Bengaluru,0,,0,0,14,Low,Follow up in 3 days,No reply yet (Lower) | 0 follow-ups (Lower) | 0 min since enquiry (Higher),0.14477822210668842,0,True,0,242,300
+LW-1991,JEE,Website,Hyderabad,441,14,1,1,59,Medium,Send fee details,First reply in 14 min (Higher) | JEE course (Higher) | 441 min since enquiry (Higher),0.5865326469451565,1,True,0,98,211
+LW-1992,NEET,Instagram,Chennai,2415,181,4,0,8,Low,Follow up in 3 days,"Instagram source (Lower) | First reply in 181 min (Lower) | 2,415 min since enquiry (Lower)",0.07806488047379388,0,True,0,285,42
+LW-1993,JEE,Referral,Bengaluru,2498,728,2,1,69,Medium,Send fee details,Referral source (Higher) | First reply in 728 min (Lower) | 2 follow-ups (Higher),0.6945776272604568,1,True,0,75,31
+LW-1995,NEET,Walk-in,Pune,1519,0,1,1,84,High,Call today,First reply in 0 min (Higher) | Walk-in source (Higher) | 1 follow-up (Higher),0.8353297374586437,1,True,0,32,127
+LW-1998,JEE,Instagram,Bengaluru,2488,1345,1,0,7,Low,Follow up in 3 days,"Instagram source (Lower) | First reply in 1,345 min (Lower) | 2,488 min since enquiry (Lower)",0.0703166755306759,0,True,0,289,35

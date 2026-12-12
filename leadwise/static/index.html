@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LeadWise · Admissions</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell top">
+        <div class="brand">
+          <svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true">
+            <path fill="#ccf677" d="M2 27V16l7-5v16zm10 0V9l7-5v23zm10 0V13l7-5v19z" /></svg
+          >LeadWise
+        </div>
+        <nav>
+          <button id="queueTab" aria-pressed="true">Call queue</button>
+          <button id="reviewTab" aria-pressed="false">Model review</button>
+        </nav>
+        <span class="badge">Synthetic data</span>
+      </div>
+    </header>
+    <main class="shell">
+      <p id="status" role="status">Loading the queue…</p>
+      <section id="queue" hidden>
+        <div class="heading">
+          <div>
+            <div class="eyebrow">Admissions desk</div>
+            <h1>Call queue</h1>
+          </div>
+          <button class="primary" id="add"><span aria-hidden="true">＋</span> New enquiry</button>
+        </div>
+        <div id="filters" aria-label="Filter by priority"></div>
+        <div class="workspace">
+          <div class="card list">
+            <div class="toolbar">
+              <label class="search"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="10" cy="10" r="7" />
+                  <path d="M15 15l7 7" />
+                </svg>
+                <input
+                  aria-label="Search by ID, source or course"
+                  id="query"
+                  type="search"
+                  placeholder="Search ID, source or course"
+              /></label>
+              <select id="cityFilter" aria-label="Filter by city">
+                <option value="">All cities</option>
+              </select>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Enquiry</th>
+                  <th class="channel">Source</th>
+                  <th>Score ↓</th>
+                  <th>Priority</th>
+                </tr>
+              </thead>
+              <tbody id="rows"></tbody>
+            </table>
+            <div id="empty" hidden>
+              No matching enquiries. <button id="clear">Clear filters</button>
+            </div>
+            <div class="pager">
+              <span id="range"></span><button id="prev" aria-label="Previous page">‹</button>
+              <button id="next" aria-label="Next page">›</button>
+            </div>
+          </div>
+          <aside class="card" id="details" tabindex="-1" aria-live="polite"></aside>
+        </div>
+        <p class="foot">
+          Ranked by estimated chance of joining within 30 days. Select an enquiry to see the
+          reasons.
+        </p>
+      </section>
+      <section id="review" hidden></section>
+      <footer>
+        LeadWise · Synthetic admissions demo
+        <a href="/docs" target="_blank" rel="noopener">API docs ↗</a>
+      </footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="formTitle">
+      <form id="form">
+        <div class="heading">
+          <h2 id="formTitle">Score an enquiry</h2>
+          <button type="button" id="close" aria-label="Close">×</button>
+        </div>
+        <p>Try a synthetic example. Added enquiries last until you refresh the page.</p>
+        <div class="fields">
+          <label>Course<select name="course"></select></label>
+          <label>Source<select name="source"></select></label>
+          <label>City<select name="location"></select></label>
+          <label
+            >Age in minutes<input
+              type="number"
+              name="age_minutes"
+              value="0"
+              min="0"
+              max="2880"
+              required
+          /></label>
+          <label
+            >First reply in minutes<input
+              name="response_time_minutes"
+              type="number"
+              min="0"
+              max="2880"
+              placeholder="No reply yet"
+          /></label>
+          <label
+            >Follow-ups<input type="number" name="follow_ups" min="0" max="4" value="0" required
+          /></label>
+        </div>
+        <p>
+          Leave reply time blank if unanswered. Use 0 for an immediate reply. Allow an hour per
+          follow-up after the first reply.
+        </p>
+        <p id="error" role="alert"></p>
+        <button class="primary" id="submit">Score &amp; add to queue</button>
+      </form>
+    </dialog>
+  </body>
+</html>
