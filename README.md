@@ -91,6 +91,7 @@ Measured example response (last digits of the probability may vary by platform).
 }
 ~~~
 
+Omitting response_time_minutes is equivalent to sending null. Both mean unanswered.
 Unknown fields (including joined), unsupported categories, invalid types and impossible
 timelines return HTTP 422. Missing or unreadable local models return HTTP 503. Rebuild
 and restart if the service is unavailable. Inference failures return HTTP 500 without

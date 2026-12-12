@@ -122,6 +122,14 @@ def test_missing_fields(client):
     assert client.post("/predict", json={}).status_code == 422
 
 
+def test_swagger_omitted_reply_matches_null(client):
+    fresh = {key: value for key, value in EXAMPLE.items() if value is not None}
+    response = client.post("/predict", json=fresh)
+    assert response.status_code == 200
+    assert response.json() == client.post("/predict", json=EXAMPLE).json()
+    assert client.post("/predict", json=fresh | {"follow_ups": 1}).status_code == 422
+
+
 @pytest.mark.parametrize(
     "change",
     [

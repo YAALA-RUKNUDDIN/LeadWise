@@ -31,7 +31,10 @@ class Enquiry(BaseModel):
     location: Literal[*CITIES]
     age_minutes: int = Field(ge=0, le=2880, description="Minutes since the enquiry arrived")
     response_time_minutes: int | None = Field(
-        ge=0, le=2880, description="Time to first reply. Null means still unanswered."
+        default=None,
+        ge=0,
+        le=2880,
+        description="Time to first reply. Omit or use null if unanswered.",
     )
     follow_ups: int = Field(ge=0, le=4, description="Additional contacts after first reply")
 
