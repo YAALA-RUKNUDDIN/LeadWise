@@ -47,11 +47,14 @@ def test_split_and_retraining(bundle):
     assert manifest.enquiry_id.nunique() == len(manifest) == 2000
     assert [len(train), len(val), len(test)] == [1400, 300, 300]
     for name, subset in [("train", train), ("validation", val), ("test", test)]:
-        assert set(manifest[manifest.split == name].enquiry_id) == set(subset.enquiry_id)
+        assert set(manifest[manifest.split == name].enquiry_id) == set(
+            subset.enquiry_id
+        )
     other = fit(train, val)
     assert other["threshold"] == bundle["threshold"]
     np.testing.assert_allclose(
-        other["model"].predict_proba(inputs(test)), bundle["model"].predict_proba(inputs(test))
+        other["model"].predict_proba(inputs(test)),
+        bundle["model"].predict_proba(inputs(test)),
     )
     np.testing.assert_allclose(
         bundle["model"][:-1].transform(inputs(train)).mean(axis=0), bundle["center"]
@@ -80,16 +83,31 @@ def test_explanations_reconstruct_predictions(bundle):
         assert [r["feature"] for r in result["reasons"]] == [GROUPS[i] for i in top]
         for i, reason in zip(top, result["reasons"]):
             assert reason["direction"] == (
-                "Higher" if parts[i] > 1e-6 else "Lower" if parts[i] < -1e-6 else "Neutral"
+                "Higher"
+                if parts[i] > 1e-6
+                else "Lower"
+                if parts[i] < -1e-6
+                else "Neutral"
             )
 
 
 @pytest.mark.parametrize(
     "score,tier",
-    [(0, "Low"), (39, "Low"), (40, "Medium"), (69, "Medium"), (70, "High"), (100, "High")],
+    [
+        (0, "Low"),
+        (39, "Low"),
+        (40, "Medium"),
+        (69, "Medium"),
+        (70, "High"),
+        (100, "High"),
+    ],
 )
 def test_priority(score, tier):
-    advice = {"High": "Call today", "Medium": "Send fee details", "Low": "Follow up in 3 days"}
+    advice = {
+        "High": "Call today",
+        "Medium": "Send fee details",
+        "Low": "Follow up in 3 days",
+    }
     assert action(score) == (tier, advice[tier])
 
 
@@ -183,10 +201,42 @@ def test_evaluation_matches_predictions(client):
     assert (records.predicted == (records.probability >= m["threshold"])).all()
     assert (records.correct == (records.joined == records.predicted)).all()
     assert records.correct.mean() == pytest.approx(m["model"]["accuracy"])
-    assert records[records.predicted == 1].joined.mean() == pytest.approx(m["model"]["precision"])
-    assert records[records.joined == 1].predicted.mean() == pytest.approx(m["model"]["recall"])
+    assert records[records.predicted == 1].joined.mean() == pytest.approx(
+        m["model"]["precision"]
+    )
+    assert records[records.joined == 1].predicted.mean() == pytest.approx(
+        m["model"]["recall"]
+    )
     for col, key in [("probability", "model_hits"), ("age_minutes", "oldest_hits")]:
         top = records.sort_values([col, "enquiry_id"], ascending=[False, True]).head(20)
         assert top.joined.sum() == m[key]
     t = m["timing"]
-    assert t["n"] == 100 and t["cost_inr"] == pytest.approx(t["seconds"] * t["hourly_inr"] / 3600)
+    assert t["n"] == 100 and t["cost_inr"] == pytest.approx(
+        t["seconds"] * t["hourly_inr"] / 3600
+    )
+
+
+def test_browser_policy(client):
+    response = client.get("/")
+    assert "frame-ancestors 'none'" in response.headers["content-security-policy"]
+    assert response.headers["x-content-type-options"] == "nosniff"
+    assert client.get("/", headers={"host": "unconfigured.invalid"}).status_code == 400
+
+
+def test_body_limits(client):
+    assert client.post("/predict", content="plain text").status_code == 415
+    assert client.post("/predict", json={"data": "a" * 4096}).status_code == 413
+    assert client.post("/predict", content=iter([b"{}"])).status_code == 411
+
+
+def test_deployment(monkeypatch):
+    monkeypatch.setenv("LEADWISE_MODE", "production")
+    monkeypatch.delenv("LEADWISE_HOSTS", raising=False)
+    with pytest.raises(ValueError):
+        create_app()
+    monkeypatch.setenv("LEADWISE_HOSTS", "demo.example.org")
+    with TestClient(create_app(), base_url="https://demo.example.org") as session:
+        assert session.get("/health").status_code == 200
+        assert session.get("/docs").status_code == 404
+        assert session.get("/openapi.json").status_code == 404
+        assert session.post("/predict", json=EXAMPLE).status_code == 200

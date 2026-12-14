@@ -148,3 +148,14 @@ cost estimate, ranked dashboard, filtering and temporary scoring. This is a loca
 There is no authentication, database, CRM integration, outbound messaging, public deployment
 or real-world validation. Scores depend on simulator assumptions. Human reviewers should
 keep every enquiry in the follow-up process. See the report for real-data safeguards.
+
+## Running safely
+
+Use only synthetic inputs. Keep the demo on loopback. Rebuild the model locally from
+the tracked files, and keep the model and reports read-only for the serving process.
+For a hosted test, set LEADWISE_MODE to production and LEADWISE_HOSTS to a comma-separated
+list of explicit hostnames without ports. This hides the API docs and rejects other hosts.
+The app does not load .env automatically. Set variables in the process environment.
+Serve behind HTTPS with authentication, rate limits, request timeouts and a 4 KiB body
+limit. The scoring route expects fixed-length JSON. Do not put personal data in URLs or logs.
+The demo has no user accounts or persistent storage. Do not expose it directly to the internet.
